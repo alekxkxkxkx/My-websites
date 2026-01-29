@@ -1,0 +1,39 @@
+.city{
+font-family:Arial, sans-serif ;
+font-size: 14px;
+color:rgb(255, 1, 1)
+}
+#London{
+background-color: aqua;
+border: 1px;
+
+}
+#Paris{
+    background-color: brown;
+    border: 1px;
+padding: 10px;
+margin: 5px;
+}
+#Tokyo{
+    background-color: black;
+    border: 1px;
+    padding: 10px;
+    margin: 5px;
+}
+#info1{
+    background-color: rgb(200, 208, 205);
+    border: 1px;
+}
+#info2{
+    background-color: rgb(192, 175, 207);
+    border: 1px;
+}
+#info3{
+    background-color: rgb(149, 149, 169);
+    border: 1px;
+    padding: 10px;
+    margin: 5px;
+}
+body{
+    background-color: blanchedalmond;
+}
